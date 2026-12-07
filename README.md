@@ -1,25 +1,61 @@
-<<<<<<< HEAD
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Flight Search & Booking Engine
 
-# Run and deploy your AI Studio app
+> A web application exploring flight discovery and booking workflows.
 
-This contains everything you need to run your app locally.
+![React](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react)
+![Node](https://img.shields.io/badge/Node.js-Backend-339933?logo=node.js)
+![REST](https://img.shields.io/badge/Architecture-REST_API-blue)
 
-View your app in AI Studio: https://ai.studio/apps/3792efd5-8a7a-442c-908f-d031a51a9529
+## Overview
 
-## Run Locally
+An academic frontend engineering project focused on flight search and booking application development.
 
-**Prerequisites:**  Node.js
+## Technology Stack
+
+| Technology | Intended Role |
+| --- | --- |
+| React | User interface |
+| Node.js | Server-side runtime |
+| Express.js | API development |
+| REST APIs | Application communication |
+| LocalStorage | Browser-side persistence |
+
+## Application Design
+
+```mermaid
+flowchart LR
+    A[User] --> B[React Interface]
+    B --> C[Application Logic]
+    C --> D[REST API Layer]
+    B --> E[Browser Storage]
+```
+
+This diagram represents the application design described in the repository.
+
+## Local Development
+
+The original project documentation specifies Node.js and npm.
+
+```bash
+npm install
+npm run dev
+```
+
+If the application requires Gemini integration, configure GEMINI_API_KEY in a local environment file. Never commit API credentials.
+
+## Project Scope
+
+The repository demonstrates flight search and booking application concepts. Live airline integration, real payments and production deployment are not established by this documentation.
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
-=======
-# FEDF-PROJECT---Flight-Search-Booking-Engine-
-A web-based Flight Search and Booking Engine built with React.js, Node.js, Express.js, REST APIs, and LocalStorage.
->>>>>>> d309a4b2a4a0cf7061c0dd1e5859584a02e18411
+---
+
+## Author
+
+**Kamtam Priyanka**
+
+B.Tech — Computer Science & Information Technology  
+KLH University
+
+[GitHub Portfolio](https://github.com/KAMTAM-PRIYANKA23) |
+[LinkedIn](https://www.linkedin.com/in/kamtam-priyanka-2682a6364/)
